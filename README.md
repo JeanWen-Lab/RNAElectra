@@ -1,2 +1,5 @@
 # RNAElectra
-JeanWen-Lab project link to the source repository.
+
+This is the JeanWen-Lab project link for RNAElectra.
+
+[Open the source repository](https://github.com/FreakingPotato/RNAELECTRA)
